@@ -25,6 +25,7 @@ py_test(
         "app_manager_test.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":app_manager_lib",
         third_party("absl/testing:absltest"),
@@ -50,6 +51,7 @@ py_test(
         "file_storage_test.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":file_storage_lib",
         third_party("absl/testing:absltest"),
@@ -80,6 +82,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":acl_service_lib",
         third_party("absl/testing:absltest"),
@@ -111,6 +114,7 @@ py_test(
         "mailer_test.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":mailer_lib",
         third_party("absl/testing:absltest"),
@@ -140,6 +144,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":task_scheduler_lib",
         "//pyglib:stringutil",

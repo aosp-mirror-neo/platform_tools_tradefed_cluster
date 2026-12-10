@@ -59,6 +59,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_messages_lib",
         ":api_test_lib",
@@ -89,6 +90,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":affinity_manager_lib",
         ":testbed_dependent_test_lib",
@@ -158,6 +160,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_messages_lib",
         ":api_test_lib",
@@ -234,6 +237,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         ":datastore_test_util_lib",
@@ -269,6 +273,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_messages_lib",
         ":api_test_lib",
@@ -314,6 +319,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         ":datastore_test_util_lib",
@@ -348,6 +354,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         ":datastore_entities_lib",
@@ -378,6 +385,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         ":datastore_test_util_lib",
@@ -409,6 +417,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":command_attempt_monitor_lib",
         ":command_event_test_util",
@@ -445,6 +454,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":command_error_type_config_lib",
         ":testbed_dependent_test_lib",
@@ -474,6 +484,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         "//third_party/py/google/protobuf:use_fast_cpp_protos",  # Automatically added go/proto_python_upb_flip
@@ -506,6 +517,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":command_event_handler_lib",
         ":command_event_test_util",
@@ -535,6 +547,7 @@ py_test(
         "command_event_test.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":command_event_lib",
         ":command_event_test_util",
@@ -588,6 +601,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_messages_lib",
         ":command_event_test_util",
@@ -613,6 +627,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":command_lib",
         ":testbed_dependent_test_lib",
@@ -656,6 +671,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":affinity_manager_lib",
         ":api_test_lib",
@@ -684,6 +700,7 @@ py_test(
         "command_task_matcher_test.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":api_messages_lib",
         ":command_task_matcher_lib",
@@ -714,6 +731,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         ":datastore_test_util_lib",
@@ -742,6 +760,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":command_task_store_lib",
         ":testbed_dependent_test_lib",
@@ -775,6 +794,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":command_event_test_util",
         ":commander_lib",
@@ -808,6 +828,7 @@ py_test(
         "common_test.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":common_lib",
         third_party("six"),
@@ -883,6 +904,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":config_syncer_gcs_to_ndb_lib",
         ":datastore_entities_lib",
@@ -918,6 +940,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         ":datastore_test_util_lib",
@@ -951,6 +974,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":common_lib",
         ":datastore_entities_lib",
@@ -980,6 +1004,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_messages_lib",
         ":datastore_entities_lib",
@@ -1028,6 +1053,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":datastore_entities_lib",
         ":device_info_cleaner_lib",
@@ -1059,6 +1085,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":device_history_cleaner_lib",
         ":testbed_dependent_test_lib",
@@ -1094,6 +1121,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":datastore_test_util_lib",
         ":device_info_reporter_lib",
@@ -1131,6 +1159,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":datastore_test_util_lib",
         ":device_manager_lib",
@@ -1170,6 +1199,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":datastore_test_util_lib",
         ":device_monitor_lib",
@@ -1204,6 +1234,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         "//third_party/py/google/protobuf:use_fast_cpp_protos",  # Automatically added go/proto_python_upb_flip
@@ -1233,6 +1264,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_messages_lib",
         ":api_test_lib",
@@ -1267,6 +1299,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         ":datastore_test_util_lib",
@@ -1292,6 +1325,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":datastore_test_util_lib",
         ":device_blocker_lib",
@@ -1345,6 +1379,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":datastore_entities_lib",
         ":datastore_test_util_lib",
@@ -1363,6 +1398,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":common_lib",
         ":datastore_entities_lib",
@@ -1381,6 +1417,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         ":common_lib",
@@ -1402,6 +1439,7 @@ py_test(
         "host_event_test.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":api_messages_lib",
         ":host_event_lib",
@@ -1431,6 +1469,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":lab_resource_monitor_lib",
         ":testbed_dependent_test_lib",
@@ -1457,6 +1496,7 @@ py_test(
         "metric_test.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":metric_lib",
         third_party("webtest"),
@@ -1487,6 +1527,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":datastore_test_util_lib",
         ":note_manager_lib",
@@ -1518,6 +1559,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":datastore_test_util_lib",
         ":notification_handler_lib",
@@ -1549,6 +1591,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":datastore_test_util_lib",
         ":env_config_lib",
@@ -1588,6 +1631,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         "//third_party/py/google/protobuf:use_fast_cpp_protos",  # Automatically added go/proto_python_upb_flip
@@ -1619,6 +1663,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         "//third_party/py/google/protobuf:use_fast_cpp_protos",  # Automatically added go/proto_python_upb_flip
@@ -1652,6 +1697,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         "//third_party/py/google/protobuf:use_fast_cpp_protos",  # Automatically added go/proto_python_upb_flip
@@ -1688,6 +1734,7 @@ py_test(
         "not_run:arm",
         "requires-net:external",
     ],
+    type_checking = False,
     deps = [
         ":datastore_test_util_lib",
         ":env_config_lib",
@@ -1725,6 +1772,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":command_event_test_util",
         ":datastore_test_util_lib",
@@ -1756,6 +1804,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":api_test_lib",
         ":datastore_test_util_lib",
@@ -1797,6 +1846,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":server_lib",
         ":testbed_dependent_test_lib",

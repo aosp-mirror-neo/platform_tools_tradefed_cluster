@@ -36,6 +36,7 @@ py_test(
         "command_util_test.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":command_util",
         "//third_party/py/google/protobuf:use_fast_cpp_protos",  # Automatically added go/proto_python_upb_flip
@@ -63,6 +64,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":email_sender_lib",
         "//third_party/py/google/protobuf:use_fast_cpp_protos",  # Automatically added go/proto_python_upb_flip
@@ -105,6 +107,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":ndb_shim_lib",
         ":ndb_util_lib",
@@ -132,6 +135,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":pubsub_client_lib",
         "//third_party/py/google/protobuf:use_fast_cpp_protos",  # Automatically added go/proto_python_upb_flip
@@ -155,6 +159,7 @@ py_test(
         "elasticsearch_client_test.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":elasticsearch_client_lib",
         "//third_party/py/elasticsearch",
@@ -216,6 +221,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["not_run:arm"],
+    type_checking = False,
     deps = [
         ":datastore_emulator_lib",
         "//third_party/py/google/protobuf:use_fast_cpp_protos",  # Automatically added go/proto_python_upb_flip

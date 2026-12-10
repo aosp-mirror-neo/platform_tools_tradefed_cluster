@@ -35,6 +35,7 @@ py_test(
         "base_test.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":base_lib",
         "//third_party/py/google/protobuf:use_fast_cpp_protos",  # Automatically added go/proto_python_upb_flip
@@ -60,6 +61,7 @@ py_test(
         "google_cloud_test.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":google_cloud_lib",
         "//third_party/py/google/protobuf:use_fast_cpp_protos",  # Automatically added go/proto_python_upb_flip
@@ -101,6 +103,7 @@ py_test(
         "registry_test.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":registry_lib",
         "//third_party/py/google/protobuf:use_fast_cpp_protos",  # Automatically added go/proto_python_upb_flip

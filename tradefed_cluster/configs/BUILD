@@ -69,6 +69,7 @@ py_test(
         ":testdata",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":lab_config_lib",
         third_party("six"),
@@ -84,6 +85,7 @@ py_test(
         ":testdata",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":unified_lab_config_lib",
     ],
